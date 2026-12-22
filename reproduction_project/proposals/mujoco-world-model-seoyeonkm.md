@@ -56,3 +56,7 @@ A*, DWA(지역 장애물 회피)는 외부 저장소 없이 직접 구현한다.
 - **공유할 결과** · 환경·학습·계획·평가 코드와 문서, 조건을 바꿔 평가하는 벤치마크(장애물 배치·동역학·센서 노이즈), 재현 방법, 축별 성능 비교표를 남긴다. 참고한 저장소의 기여 가이드에 맞춰 기능 개선 PR도 제안한다. 코드·모델·데이터를 재배포할 때는 각 저장소의 라이선스를 확인한다. ([MuJoCo Playground](https://github.com/google-deepmind/mujoco_playground), [DreamerV3](https://github.com/danijar/dreamerv3), [TD-MPC2](https://github.com/nicklashansen/tdmpc2), [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3))
 
 **모임에서 함께 결정할 점** ·  Colab GPU만으로 가능한 범위가 어디까지인지 확인한다. 반복적으로 실험하기에 범위가 크면 3번 연구 질문의 세 축 중 하나(동역학 변화)부터 시작한다.
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e4c793e4-0a7a-4e2c-86de-44597fa44584" />
+
